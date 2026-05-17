@@ -1,0 +1,19 @@
+# Build output
+Debug/
+Release/
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+
+# IDE files
+.settings/
+*.launch
+
+# Object files
+*.o
+*.d
+
+# STM32CubeMX backup
+*.bak
